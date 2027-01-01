@@ -1,0 +1,62 @@
+[
+  {
+    "id": "Q01",
+    "category": "Space Radiation",
+    "question": "What are the biggest radiation threats during a human mission to Mars?",
+    "expected_terms": ["galactic cosmic", "solar particle", "radiation", "shielding", "dose", "exposure"]
+  },
+  {
+    "id": "Q02",
+    "category": "Space Radiation",
+    "question": "How can spacecraft protect astronauts from galactic cosmic radiation?",
+    "expected_terms": ["hydrogen", "polyethylene", "shielding", "gcr", "secondary", "mass"]
+  },
+  {
+    "id": "Q03",
+    "category": "Life Support Systems",
+    "question": "How do closed-loop life support systems work for long-duration missions?",
+    "expected_terms": ["eclss", "closed", "oxygen", "water", "carbon dioxide", "recovery"]
+  },
+  {
+    "id": "Q04",
+    "category": "Life Support Systems",
+    "question": "What technologies are used to recycle water in spacecraft?",
+    "expected_terms": ["water recovery", "urine", "distillation", "filtration", "potable", "recycling"]
+  },
+  {
+    "id": "Q05",
+    "category": "Life Support Systems",
+    "question": "How can oxygen be generated and maintained during a Mars mission?",
+    "expected_terms": ["oxygen", "electrolysis", "sabatier", "co2", "atmosphere", "generation"]
+  },
+  {
+    "id": "Q06",
+    "category": "Spacecraft Design",
+    "question": "What are the major engineering challenges of designing a Mars transit habitat?",
+    "expected_terms": ["habitat", "transit", "mass", "thermal", "power", "structure"]
+  },
+  {
+    "id": "Q07",
+    "category": "Spacecraft Design",
+    "question": "What are the major challenges associated with Mars entry, descent, and landing?",
+    "expected_terms": ["entry", "descent", "landing", "atmosphere", "deceleration", "payload"]
+  },
+  {
+    "id": "Q08",
+    "category": "Mission Planning",
+    "question": "What are the important considerations when planning a human mission to Mars?",
+    "expected_terms": ["trajectory", "launch", "conjunction", "transit", "surface", "architecture"]
+  },
+  {
+    "id": "Q09",
+    "category": "Space Radiation",
+    "question": "Compare different radiation shielding approaches discussed in NASA reports.",
+    "expected_terms": ["aluminum", "polyethylene", "hydrogen", "shielding", "gcr", "spe"]
+  },
+  {
+    "id": "Q10",
+    "category": "Human Mission to Mars",
+    "question": "What research gaps remain in long-duration human space exploration?",
+    "expected_terms": ["mars", "human", "risk", "reliability", "radiation", "life support"]
+  }
+]

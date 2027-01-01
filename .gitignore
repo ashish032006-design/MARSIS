@@ -1,0 +1,33 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+.pytest_cache/
+
+# Environment & Secrets
+.env
+*.local.env
+
+# Data & Databases (generated at runtime)
+data/raw_pdfs/
+data/extracted_text/
+data/processed_chunks/
+data/chroma_db/
+data/metadata/
+data/logs/
+data/reports/
+data/*.db
+data/*.sqlite*
+
+# Frontend
+frontend/node_modules/
+frontend/.next/
+frontend/out/
+
+# Logs & OS
+*.log
+.DS_Store
+Thumbs.db
